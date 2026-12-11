@@ -93,7 +93,7 @@ CodeAlpha_IrisFlowerClassification/
 
 1. **Clone or download the repository:**
    ```bash
-   git clone https://github.com/<your-username>/CodeAlpha_IrisFlowerClassification.git
+   git clone https://github.com/Himanshuraj10/CodeAlpha_IrisFlowerClassification.git
    cd CodeAlpha_IrisFlowerClassification
    ```
 
@@ -102,6 +102,8 @@ CodeAlpha_IrisFlowerClassification/
    python -m venv .venv
    # Windows (PowerShell)
    .venv\Scripts\Activate.ps1
+   # Windows (Command Prompt)
+   .venv\Scripts\activate.bat
    # macOS / Linux
    source .venv/bin/activate
    ```
@@ -184,7 +186,7 @@ All charts are generated automatically into `outputs/`:
 
 ## Author
 
-- **Name:** [Your Name]
+- **Name:** Himanshuraj10
 - **Internship:** CodeAlpha Data Science Internship
 - **Course:** B.Tech CSE (AI & ML), 3rd Semester
-- **GitHub:** [https://github.com/your-username](https://github.com/your-username)
+- **GitHub:** [https://github.com/Himanshuraj10](https://github.com/Himanshuraj10)

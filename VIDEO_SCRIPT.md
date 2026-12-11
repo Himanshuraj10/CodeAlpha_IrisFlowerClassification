@@ -6,7 +6,7 @@
 ---
 
 ### 1. Introduction (0:00 – 0:20)
-"Hello everyone! My name is **[Your Name]**, and I am a Data Science Intern at **CodeAlpha**. Today, I am excited to present my first Machine Learning project for the CodeAlpha Data Science Internship: **Iris Flower Classification**."
+"Hello everyone! My name is **Himanshuraj10**, and I am a Data Science Intern at **CodeAlpha**. Today, I am excited to present my first Machine Learning project for the CodeAlpha Data Science Internship: **Iris Flower Classification**."
 
 ### 2. Problem Statement (0:20 – 0:35)
 "The goal of this project is to build a Machine Learning classification model that can automatically identify the species of an Iris flower—whether it is **Iris Setosa**, **Iris Versicolor**, or **Iris Virginica**—based on four physical measurements."
